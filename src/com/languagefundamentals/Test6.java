@@ -19,11 +19,12 @@ public class Test6 {
 		int d1=d;
 		int e1=e;
 		
-		System.out.println(a);
-		System.out.println(b);
-		System.out.println(c);
-		System.out.println(d);
-		System.out.println(e);
+		System.out.println(a1);
+		System.out.println(b1);
+		System.out.println(c1);
+		System.out.println(d1);
+		System.out.println(e1);
+		
 
 		
 		
