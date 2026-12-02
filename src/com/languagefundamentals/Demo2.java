@@ -9,6 +9,9 @@ public class Demo2 {
    System.out.println("Pencils he can Purchase:"+ userAmount/priceofPencil); // quotient value
    System.out.println("Reamaining balance:"+userAmount%priceofPencil); // remainder value
    
+   
+	   
+
 
    
 	}
