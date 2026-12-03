@@ -6,7 +6,7 @@ public class MethodsTest {
 		System.out.println("main method started");
 		addition(10,10,10);
 		multiplication(5.5F,3.0F); 
-		hello(); // no paramters
+		hello(); // no parameters
 
 	}
 
