@@ -1,7 +1,7 @@
 package com.methods;
 
 import java.util.Scanner;
-
+// no return type +parameters
 public class Library {
 	String bookName;
   int  availableBooks=4;
