@@ -127,7 +127,7 @@ public class HRCallScreening {
 			System.out.println("Experience criteria not met");
 		}
 		
-		
+		sc.close();
 			
 			
 		
