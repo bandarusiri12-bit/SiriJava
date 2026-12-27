@@ -70,9 +70,9 @@ public class Restaraunt {
 				
 				 double itemTotal = pbPrice * quantity;
 				 vegTotalBill = vegTotalBill + itemTotal;
-				orderDetails = orderDetails +
-			            "Paneer Biryani   Qty: " + quantity +
-			            "   Total: ₹" + itemTotal + "\n";
+				 orderDetails = orderDetails +
+			            "Paneer Biryani Price:₹700   Qty: " + quantity +
+			             "   Total: ₹" + itemTotal + "\n";
 
 				System.out.println("Paneer Biryani"+itemTotal);
 
@@ -115,6 +115,7 @@ public class Restaraunt {
 			double nonveg_totalbill =0;
 		
 			
+			
 		
 		do {
 			
@@ -131,14 +132,14 @@ public class Restaraunt {
 			
 			case "chb" -> {
 				
-			double chPrice = 700;
-			double itemTotal =chPrice*quantity;
+			double chbPrice = 700;
+			double itemTotal =chbPrice*quantity;
 				nonveg_totalbill = nonveg_totalbill+itemTotal;
 				
 				orderDetails = orderDetails +
 			            "Chicken Biryani  Price:₹700 Qty: " + quantity +
 			            "   Total: ₹" + itemTotal + "\n";
-				System.out.println("Chicken biryani"+chPrice);
+				System.out.println("Chicken biryani"+chbPrice);
 
 				System.out.println("Chicken biryani"+itemTotal);
 			}
